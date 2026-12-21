@@ -81,10 +81,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Acha Vibe — Descubra sua próxima vibe" },
+      { title: "Acha_Vibes_2026 — Descubra sua próxima vibe" },
       { name: "description", content: "Descubra peças e looks que combinam com você." },
-      { name: "author", content: "Acha Vibe" },
-      { property: "og:title", content: "Acha Vibe — Descubra sua próxima vibe" },
+      { name: "author", content: "Acha_Vibes_2026" },
+      { property: "og:title", content: "Acha_Vibes_2026 — Descubra sua próxima vibe" },
       { property: "og:description", content: "Descubra peças e looks que combinam com você." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
