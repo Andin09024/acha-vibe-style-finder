@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## App architecture
+- Keep the fashion catalog browser-only with typed static data in `src/data`, pure filtering utilities in `src/utils`, persistence hooks in `src/hooks`, and reusable presentation in `src/components/fashion`; this makes later API substitution independent of the UI.
+- Keep navigation and shareable catalog filters in TanStack Start route search parameters; the scaffold's routing stack remains fixed.
